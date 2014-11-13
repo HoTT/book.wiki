@@ -1,1 +1,1 @@
-Welcome to the book wiki!!
+This wiki is not in use.  There is a general wiki for homotopy type theory [here](http://ncatlab.org/homotopytypetheory).
