@@ -1,1 +1,1 @@
-This wiki is not in use, except that it hosts the [[Nightly builds]] page. The general wiki for homotopy type theory is the nLab, which can be found [here](http://ncatlab.org/).
+This wiki is not in use, except that it hosts the [[Nightly builds]] page.  There is a general wiki for homotopy type theory [here](http://ncatlab.org/homotopytypetheory).
